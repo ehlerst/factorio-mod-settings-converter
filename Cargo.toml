@@ -2,6 +2,9 @@
 name = "factorio-mod-settings-converter"
 version = "0.1.0"
 edition = "2024"
+license = "Apache-2.0"
+description = "Convert Factorio mod-settings.dat between binary and JSON/YAML formats"
+repository = "https://github.com/ehlerst/factorio-mod-settings-converter"
 
 [dependencies]
 anyhow = "1.0.102"
